@@ -69,6 +69,3 @@ Open the local URL shown by Streamlit, enter a review, and click **Analyze senti
 
 The provided dataset contains 10,000 records but only 300 unique review-text templates. The training script keeps all records and removes only exact duplicate rows. This is worth mentioning when discussing the evaluation result: repeated templates make the test task easier than completely new real-world reviews.
 
-## Limitations
-
-This is intentionally a basic traditional NLP project. It does not use deep learning, external APIs, or a large language model. Predictions can still be uncertain for reviews that are very short, sarcastic, or unlike the training data.
